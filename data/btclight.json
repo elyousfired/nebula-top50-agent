@@ -1,6 +1,6 @@
 {
  "BTCUSDT": {
-  "lastDay": 1797811200000,
+  "lastDay": 1797897600000,
   "light": 0,
   "pos": false,
   "entryPx": null,
@@ -10,11 +10,11 @@
   "dd": 0,
   "trades": 0,
   "eqNow": 1,
-  "holdNow": 0.8053630702273388,
-  "last": 48186
+  "holdNow": 0.7836303345734847,
+  "last": 46885.7
  },
  "ETHUSDT": {
-  "lastDay": 1797811200000,
+  "lastDay": 1797897600000,
   "light": 0,
   "pos": false,
   "entryPx": null,
@@ -24,11 +24,11 @@
   "dd": 0,
   "trades": 0,
   "eqNow": 1,
-  "holdNow": 0.9254306086252664,
-  "last": 1554.89
+  "holdNow": 0.8998797747860349,
+  "last": 1511.96
  },
  "ROTATION": {
-  "lastDay": 1797811200000,
+  "lastDay": 1797897600000,
   "light": 0,
   "hold": "cash",
   "units": 0,
@@ -38,6 +38,6 @@
   "dd": 0,
   "trades": 0,
   "eqNow": 1,
-  "holdNow": 0.8053630702273388
+  "holdNow": 0.7836303345734847
  }
 }
