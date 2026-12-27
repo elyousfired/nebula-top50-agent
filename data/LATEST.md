@@ -1,25 +1,25 @@
-# Agent Top 50 — rapport du 2026-12-26 (UTC)
+# Agent Top 50 — rapport du 2026-12-27 (UTC)
 
-Suivi depuis 2026-10-23T20:00 UTC · 381 photos du Top 50 (toutes les 4h) · 44576 trades papier clôturés · 3064 ouverts.
+Suivi depuis 2026-10-23T20:00 UTC · 386 photos du Top 50 (toutes les 4h) · 45639 trades papier clôturés · 2883 ouverts.
 
 > Trades papier uniquement (aucun ordre réel). Frais 0,1 %/côté inclus, pas de slippage. R = distance entrée → stop.
 
 ## Top 50 — dernières 24h
 
-Dernière photo 2026-12-26T04:00 UTC · top 10 : #1 CATI, #2 WET, #3 ZBT, #4 KAVA, #5 BTT, #6 CAP, #7 WEMIX, #8 CC, #9 JST, #10 BASED
-Entrés (34) : WET, KAVA, BTT, WEMIX, JST, BASED, PIEVERSE, FOGO, PORTAL, BARD, DOGS, OPG, FIGHT, ACS, SONIC, RECALL, AVAIL, 2Z, NOT, KII, CFG, SPK, MANTA, AIOZ, SUSHI, MOCA, XAI, EDGE, MOVE, ZKC, ROAM, ZEREBRO, SOMI, SPCXX
-Sortis (34) : ENA, MEE, SKR, PONS, BREV, PYBOBO, FLOCK, FHE, GOAT, ZK, ALGO, HYPE, RUNE, COOKIE, UNI, ARX, AAVE, AZTEC, CAKE, APEX, KAS, AR, ZORA, ALT, SENT, BMT, SOL, EGLD, SPX, HBAR, VIRTUAL, JTO, STETH, BEAM
+Dernière photo 2026-12-27T00:00 UTC · top 10 : #1 BREV, #2 CC, #3 LIT, #4 NOT, #5 CAP, #6 KAVA, #7 ESE, #8 DBR, #9 VVV, #10 STRK
+Entrés (30) : KAVA, ESE, DBR, VVV, STRK, VANA, ZORA, F, BERA, MON, SOMI, MOVE, MEME, PIEVERSE, ROAM, SAHARA, LAVA, BEL, PSG, CARV, HYPE, ID, SPK, WEMIX, CELO, ROBO, NFT, FIGHT, ALT, VIRTUAL
+Sortis (30) : AERO, BARD, FHE, OPG, SPX, VTHO, PORTAL, EDGE, ARX, MORPHO, WLD, FOGO, CHILLGUY, BAT, RUNE, SCR, PUFFER, METH, SUSHI, CATI, BONK, G, SPCXX, INJ, STETH, TOWNS, CTC, ALGO, LDO, JUP
 
 ## Portefeuille « tokens fiables » (liste /btc, mise à jour toutes les 4h)
 
 Depuis 2026-11-23T16:17 UTC · 21 tokens dans la liste · entrés — · sortis —.
-Ouverts : 21, moyenne -17.8% (BTC sur la même période -18.3%) · clôturés : 22, moyenne -8.8%, gagnants 27% (BTC -14.4%).
+Ouverts : 21, moyenne -18.9% (BTC sur la même période -17.8%) · clôturés : 22, moyenne -8.8%, gagnants 27% (BTC -14.4%).
 
 ## Feu BTC / ETH (papier : achat à 🟢, vente à 🔴, au open du lendemain, 0,15 %/côté)
 
-- **BTC** : feu 🔴 · hors marché · stratégie +0.0% (max DD +0.0%) · acheté et gardé -18.1% · 0 entrée(s)
-- **ETH** : feu 🔴 · hors marché · stratégie +0.0% (max DD +0.0%) · acheté et gardé -7.2% · 0 entrée(s)
-- **Rotation BTC/ETH** (feu BTC, ETH si ETH/BTC > EMA50) : feu 🔴 · tient rien (hors marché) · stratégie +0.0% (max DD +0.0%) · BTC gardé -18.1% · 0 entrée(s)
+- **BTC** : feu 🔴 · hors marché · stratégie +0.0% (max DD +0.0%) · acheté et gardé -17.6% · 0 entrée(s)
+- **ETH** : feu 🔴 · hors marché · stratégie +0.0% (max DD +0.0%) · acheté et gardé -6.0% · 0 entrée(s)
+- **Rotation BTC/ETH** (feu BTC, ETH si ETH/BTC > EMA50) : feu 🔴 · tient rien (hors marché) · stratégie +0.0% (max DD +0.0%) · BTC gardé -17.6% · 0 entrée(s)
 
 ## Quiet-box papier (alts, 10 $ par signal, seulement feu 🟡/🟢)
 
@@ -27,106 +27,99 @@ Feu 🔴 · 200 alts surveillés · ouverts 0 · clôturés 0, résultat +0.00 $
 
 ## Signal « au-dessus de l'attendu » (réel 24 h > Ampl. × BTC)
 
-33 jours · 2 jours de suite au-dessus de l'attendu : 130 cas, moyenne 3 jours après -1.4% · les autres : 513 cas, -1.6%.
+34 jours · 2 jours de suite au-dessus de l'attendu : 131 cas, moyenne 3 jours après -1.4% · les autres : 529 cas, -1.5%.
 
 ## Classement des stratégies (30 derniers jours, trades clôturés)
 
-**Meilleure sur 30J : Squeeze breakout (quiet<=10, close>plafond) || SL 2ATR · trailing 2ATR · 14J** — 0.30R par trade sur 32 trades (total 9.6R, 41% gagnants).
+**Meilleure sur 30J : Cassure plus haut 30J (prix>=haut 30J) || SL 2ATR · trailing 2ATR · 14J** — 0.25R par trade sur 18 trades (total 4.4R, 22% gagnants).
 
 | Stratégie | n 30J | E 30J (R) | total 30J | win | PF | DD | E 7J (n) | total 24h (n) | E depuis début (n) | ouverts / R latent |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Squeeze breakout (quiet<=10, close>plafond) || SL 2ATR · trailing 2ATR · 14J | 32 | 0.30 | 9.6 | 41% | 1.73 | -5.2 | -0.14 (22) | 0.8 (5) | 0.30 (32) | 6 / 1.0 |
-| Cassure plus haut 30J (prix>=haut 30J) || SL 2ATR · trailing 2ATR · 14J | 18 | 0.27 | 4.8 | 22% | 1.58 | -5.5 | 0.43 (8) | 5.7 (3) | 0.17 (20) | 3 / -0.3 |
-| Expansion rang<=10 || SL 2ATR · trailing 3ATR · 30J | 272 | 0.11 | 31.1 | 35% | 1.21 | -35.5 | 0.31 (58) | 7.1 (6) | 0.05 (300) | 42 / 4.3 |
-| Expansion rang<=10 || SL 2ATR · trailing 2ATR · 14J | 352 | 0.08 | 28.4 | 36% | 1.21 | -16.7 | 0.12 (81) | 5.4 (17) | 0.05 (391) | 23 / -1.8 |
-| Squeeze breakout (quiet<=10, close>plafond) || SL 2ATR · trailing 3ATR · 30J | 28 | 0.07 | 1.9 | 32% | 1.12 | -8.3 | -0.46 (18) | -0.4 (5) | 0.07 (28) | 10 / 3.0 |
-| Expansion rang<=10 || SL 2ATR · sans TP · 7J | 242 | 0.06 | 13.3 | 25% | 1.08 | -54.2 | 0.16 (54) | 3.2 (2) | -0.26 (396) | 34 / 7.7 |
-| Expansion rang<=10 || SL 1ATR · TP 3R · 3J | 403 | 0.05 | 20.2 | 31% | 1.07 | -30.8 | 0.12 (96) | 3.6 (18) | -0.02 (586) | 16 / -1.6 |
-| Squeeze breakout (quiet<=10, close>plafond) || SL 1.5ATR · TP 2R · 3J | 33 | 0.01 | 0.4 | 33% | 1.02 | -10.5 | -0.01 (23) | 1.8 (4) | -0.05 (44) | 5 / 0.0 |
-| Expansion rang<=10 || SL 1.5ATR · TP 2R · 3J | 363 | -0.00 | -0.2 | 38% | 1.00 | -38.1 | 0.13 (81) | 4.8 (15) | -0.08 (538) | 22 / -3.6 |
-| Accumulation calme (ACCUM., volat basse) || SL 2ATR · trailing 2ATR · 14J | 580 | -0.02 | -8.8 | 35% | 0.96 | -74.4 | 0.29 (120) | 8.6 (9) | -0.02 (645) | 30 / 2.9 |
-| Squeeze breakout (quiet<=10, close>plafond) || SL 1ATR · TP 3R · 3J | 35 | -0.03 | -0.9 | 26% | 0.97 | -8.5 | 0.04 (25) | 1.5 (6) | -0.11 (46) | 3 / 1.7 |
-| Expansion rang<=10 || SL 2ATR · TP 2R · 3J | 328 | -0.04 | -14.1 | 39% | 0.92 | -42.8 | 0.13 (73) | 8.3 (11) | -0.12 (496) | 27 / -5.8 |
-| Expansion rang<=10 || SL 1.5ATR · TP 3R · 7J | 307 | -0.05 | -15.3 | 28% | 0.93 | -38.4 | 0.01 (73) | 8.5 (11) | -0.14 (477) | 27 / 0.6 |
-| Nouvel entrant Top 50 || SL 2ATR · trailing 2ATR · 14J | 1810 | -0.06 | -102.0 | 34% | 0.86 | -216.7 | 0.13 (463) | 15.4 (62) | -0.07 (2010) | 124 / 14.1 |
-| Cassure plus haut 30J (prix>=haut 30J) || SL 2ATR · trailing 3ATR · 30J | 15 | -0.06 | -0.9 | 20% | 0.91 | -5.1 | 0.02 (6) | 3.0 (1) | -0.17 (17) | 4 / 3.4 |
-| Tout le Top 50 (témoin) || SL 2ATR · trailing 2ATR · 14J | 1985 | -0.06 | -118.4 | 34% | 0.86 | -231.8 | 0.10 (508) | 20.0 (68) | -0.07 (2215) | 129 / 14.9 |
-| Retour sur EMA20 (|écart|<=1.5%, 7J>=10%) || SL 1ATR · TP 3R · 3J | 219 | -0.08 | -17.5 | 28% | 0.89 | -59.7 | 0.28 (64) | 10.2 (4) | -0.11 (304) | 7 / 4.1 |
-| Accumulation calme (ACCUM., volat basse) || SL 2ATR · trailing 3ATR · 30J | 454 | -0.09 | -38.8 | 26% | 0.86 | -129.8 | 0.51 (79) | 1.0 (6) | -0.10 (507) | 57 / 30.4 |
-| Retour sur EMA20 (|écart|<=1.5%, 7J>=10%) || SL 2ATR · TP 2R · 3J | 187 | -0.09 | -16.0 | 39% | 0.84 | -50.5 | 0.40 (53) | 9.0 (12) | -0.13 (262) | 9 / 2.0 |
-| Pullback en tendance (PULLBACK, pente EMA>0, rang<=25) || SL 2ATR · trailing 2ATR · 14J | 439 | -0.09 | -38.0 | 34% | 0.79 | -64.2 | 0.13 (135) | 9.4 (20) | -0.08 (470) | 36 / 3.3 |
-| Retour sur EMA20 (|écart|<=1.5%, 7J>=10%) || SL 1.5ATR · TP 2R · 3J | 210 | -0.09 | -19.5 | 34% | 0.85 | -55.5 | 0.37 (59) | 6.5 (9) | -0.11 (288) | 7 / 1.9 |
-| Retour sur EMA20 (|écart|<=1.5%, 7J>=10%) || SL 2ATR · trailing 2ATR · 14J | 201 | -0.10 | -20.1 | 35% | 0.76 | -37.6 | 0.17 (59) | 8.2 (6) | -0.10 (213) | 10 / 3.4 |
-| Nouvel entrant Top 50 || SL 2ATR · TP 2R · 3J | 1737 | -0.10 | -179.8 | 38% | 0.81 | -328.2 | 0.14 (399) | 31.3 (62) | -0.14 (2199) | 132 / 1.3 |
-| Tout le Top 50 (témoin) || SL 2ATR · TP 2R · 3J | 1939 | -0.11 | -207.8 | 37% | 0.81 | -351.4 | 0.10 (455) | 35.9 (71) | -0.14 (2426) | 137 / -2.7 |
-| Accumulation calme (ACCUM., volat basse) || SL 2ATR · TP 2R · 3J | 572 | -0.13 | -72.7 | 38% | 0.77 | -142.5 | 0.36 (105) | 7.9 (16) | -0.23 (866) | 35 / 2.5 |
-| Tout le Top 50 (témoin) || SL 1.5ATR · TP 2R · 3J | 2259 | -0.13 | -299.9 | 34% | 0.79 | -466.7 | 0.08 (529) | 18.6 (79) | -0.15 (2785) | 126 / 6.4 |
-| Accumulation calme (ACCUM., volat basse) || SL 1.5ATR · TP 2R · 3J | 613 | -0.13 | -81.8 | 35% | 0.79 | -169.6 | 0.36 (107) | -0.0 (9) | -0.20 (914) | 34 / 3.1 |
-| Nouvel entrant Top 50 || SL 1.5ATR · TP 2R · 3J | 1977 | -0.14 | -268.9 | 34% | 0.79 | -415.4 | 0.09 (458) | 9.3 (62) | -0.15 (2476) | 121 / 6.1 |
-| Pullback en tendance (PULLBACK, pente EMA>0, rang<=25) || SL 2ATR · TP 2R · 3J | 396 | -0.15 | -59.6 | 34% | 0.74 | -94.1 | 0.01 (98) | 5.9 (15) | -0.16 (553) | 39 / 7.8 |
-| Pullback en tendance (PULLBACK, pente EMA>0, rang<=25) || SL 1.5ATR · TP 2R · 3J | 430 | -0.15 | -64.9 | 32% | 0.77 | -104.7 | 0.09 (111) | 3.5 (11) | -0.17 (592) | 39 / 6.9 |
-| Nouvel entrant Top 50 || SL 2ATR · trailing 3ATR · 30J | 1220 | -0.16 | -194.7 | 27% | 0.73 | -296.5 | 0.13 (248) | 12.9 (24) | -0.18 (1374) | 190 / 77.4 |
-| Accumulation calme (ACCUM., volat basse) || SL 1ATR · TP 3R · 3J | 673 | -0.16 | -108.3 | 28% | 0.79 | -221.6 | 0.40 (120) | -1.9 (12) | -0.23 (979) | 30 / 5.3 |
-| Tout le Top 50 (témoin) || SL 1ATR · TP 3R · 3J | 2619 | -0.16 | -428.1 | 26% | 0.79 | -605.5 | 0.01 (623) | 24.1 (85) | -0.18 (3197) | 116 / 26.5 |
-| Tout le Top 50 (témoin) || SL 2ATR · trailing 3ATR · 30J | 1282 | -0.17 | -215.5 | 26% | 0.72 | -303.0 | 0.06 (258) | 11.9 (25) | -0.19 (1448) | 195 / 80.9 |
-| Cassure plus haut 30J (prix>=haut 30J) || SL 1.5ATR · TP 2R · 3J | 20 | -0.17 | -3.4 | 30% | 0.77 | -9.2 | 0.55 (8) | 3.9 (2) | -0.02 (33) | 3 / -0.5 |
-| Nouvel entrant Top 50 || SL 1ATR · TP 3R · 3J | 2253 | -0.18 | -403.4 | 26% | 0.77 | -551.5 | 0.02 (535) | 15.8 (69) | -0.20 (2790) | 112 / 21.3 |
-| Squeeze breakout (quiet<=10, close>plafond) || SL 1.5ATR · TP 3R · 7J | 30 | -0.18 | -5.5 | 23% | 0.77 | -17.9 | -0.55 (20) | 1.8 (4) | -0.26 (41) | 8 / 1.6 |
-| Pullback en tendance (PULLBACK, pente EMA>0, rang<=25) || SL 1ATR · TP 3R · 3J | 478 | -0.18 | -88.1 | 25% | 0.76 | -137.4 | 0.15 (120) | 3.1 (11) | -0.23 (645) | 35 / 15.5 |
-| Tout le Top 50 (témoin) || SL 1.5ATR · TP 3R · 7J | 1680 | -0.20 | -333.2 | 25% | 0.74 | -449.4 | -0.01 (371) | 16.9 (45) | -0.25 (2159) | 159 / 57.4 |
-| Cassure plus haut 30J (prix>=haut 30J) || SL 1ATR · TP 3R · 3J | 21 | -0.21 | -4.4 | 24% | 0.76 | -14.0 | 0.11 (10) | 4.8 (3) | -0.31 (36) | 2 / -0.0 |
-| Pullback en tendance (PULLBACK, pente EMA>0, rang<=25) || SL 2ATR · trailing 3ATR · 30J | 323 | -0.22 | -69.7 | 27% | 0.65 | -95.0 | 0.18 (81) | 12.6 (5) | -0.21 (345) | 61 / 20.2 |
-| Nouvel entrant Top 50 || SL 1.5ATR · TP 3R · 7J | 1520 | -0.22 | -336.0 | 25% | 0.71 | -432.5 | -0.02 (334) | 10.9 (32) | -0.28 (1982) | 154 / 58.2 |
-| Accumulation calme (ACCUM., volat basse) || SL 1.5ATR · TP 3R · 7J | 522 | -0.23 | -118.6 | 25% | 0.71 | -179.1 | 0.30 (87) | 7.4 (7) | -0.36 (811) | 42 / 12.8 |
-| Retour sur EMA20 (|écart|<=1.5%, 7J>=10%) || SL 2ATR · trailing 3ATR · 30J | 158 | -0.24 | -37.6 | 25% | 0.60 | -52.7 | 0.27 (38) | 13.2 (4) | -0.23 (165) | 32 / 15.5 |
-| Squeeze breakout (quiet<=10, close>plafond) || SL 2ATR · TP 2R · 3J | 26 | -0.24 | -6.4 | 27% | 0.62 | -13.1 | -0.46 (16) | -0.6 (4) | -0.19 (37) | 12 / -1.0 |
-| Cassure plus haut 30J (prix>=haut 30J) || SL 2ATR · TP 2R · 3J | 17 | -0.27 | -4.6 | 29% | 0.64 | -8.5 | 0.06 (7) | 2.0 (1) | -0.18 (30) | 4 / 0.8 |
-| Pullback en tendance (PULLBACK, pente EMA>0, rang<=25) || SL 1.5ATR · TP 3R · 7J | 359 | -0.27 | -98.5 | 21% | 0.66 | -136.3 | -0.06 (93) | 9.1 (7) | -0.30 (513) | 50 / 24.1 |
-| Cassure plus haut 30J (prix>=haut 30J) || SL 1.5ATR · TP 3R · 7J | 20 | -0.31 | -6.3 | 20% | 0.64 | -12.3 | 0.08 (7) | 3.0 (1) | -0.09 (32) | 4 / -0.3 |
-| Retour sur EMA20 (|écart|<=1.5%, 7J>=10%) || SL 1.5ATR · TP 3R · 7J | 180 | -0.32 | -57.9 | 21% | 0.61 | -82.2 | 0.13 (43) | 5.9 (2) | -0.32 (254) | 23 / 16.8 |
-| Accumulation calme (ACCUM., volat basse) || SL 2ATR · sans TP · 7J | 442 | -0.35 | -155.7 | 21% | 0.53 | -194.0 | 0.33 (69) | 3.2 (5) | -0.53 (715) | 65 / 57.1 |
-| Nouvel entrant Top 50 || SL 2ATR · sans TP · 7J | 1164 | -0.39 | -452.2 | 23% | 0.48 | -504.7 | 0.13 (232) | -3.4 (13) | -0.40 (1570) | 178 / 122.5 |
-| Tout le Top 50 (témoin) || SL 2ATR · sans TP · 7J | 1207 | -0.40 | -486.8 | 22% | 0.46 | -526.5 | 0.03 (243) | -3.8 (14) | -0.42 (1612) | 180 / 132.2 |
-| Pullback en tendance (PULLBACK, pente EMA>0, rang<=25) || SL 2ATR · sans TP · 7J | 297 | -0.47 | -139.9 | 18% | 0.41 | -161.1 | -0.02 (73) | 10.0 (7) | -0.51 (438) | 56 / 28.6 |
-| Retour sur EMA20 (|écart|<=1.5%, 7J>=10%) || SL 2ATR · sans TP · 7J | 145 | -0.53 | -76.8 | 17% | 0.35 | -82.8 | -0.13 (32) | — (0) | -0.54 (215) | 38 / 38.0 |
-| Squeeze breakout (quiet<=10, close>plafond) || SL 2ATR · sans TP · 7J | 22 | -0.67 | -14.8 | 9% | 0.29 | -14.8 | -0.88 (12) | -1.3 (3) | -0.26 (33) | 16 / 6.2 |
-| Cassure plus haut 30J (prix>=haut 30J) || SL 2ATR · sans TP · 7J | 14 | -1.04 | -14.6 | 0% | 0.00 | -14.6 | -1.04 (5) | — (0) | -0.58 (26) | 5 / 4.9 |
+| Cassure plus haut 30J (prix>=haut 30J) || SL 2ATR · trailing 2ATR · 14J | 18 | 0.25 | 4.4 | 22% | 1.52 | -5.5 | 0.36 (8) | -1.0 (1) | 0.12 (21) | 2 / 0.2 |
+| Squeeze breakout (quiet<=10, close>plafond) || SL 2ATR · trailing 2ATR · 14J | 37 | 0.21 | 7.9 | 43% | 1.56 | -5.2 | -0.08 (27) | 0.5 (6) | 0.27 (38) | 5 / -3.1 |
+| Cassure plus haut 30J (prix>=haut 30J) || SL 2ATR · trailing 3ATR · 30J | 15 | 0.20 | 3.1 | 27% | 1.36 | -5.1 | 0.42 (7) | 2.8 (1) | -0.00 (18) | 3 / 0.0 |
+| Squeeze breakout (quiet<=10, close>plafond) || SL 2ATR · trailing 3ATR · 30J | 32 | 0.10 | 3.3 | 34% | 1.20 | -8.3 | -0.22 (23) | 2.2 (6) | 0.16 (33) | 9 / -4.3 |
+| Expansion rang<=10 || SL 2ATR · trailing 3ATR · 30J | 273 | 0.08 | 20.7 | 34% | 1.14 | -35.5 | 0.17 (61) | -2.8 (8) | 0.04 (308) | 43 / -3.3 |
+| Expansion rang<=10 || SL 2ATR · trailing 2ATR · 14J | 354 | 0.06 | 19.9 | 35% | 1.15 | -16.7 | 0.00 (82) | -5.5 (13) | 0.04 (401) | 23 / -4.4 |
+| Expansion rang<=10 || SL 2ATR · sans TP · 7J | 245 | 0.04 | 10.2 | 24% | 1.06 | -54.2 | 0.06 (58) | -7.2 (7) | -0.27 (403) | 37 / 0.0 |
+| Expansion rang<=10 || SL 1ATR · TP 3R · 3J | 414 | 0.02 | 8.3 | 30% | 1.03 | -30.8 | -0.10 (100) | -19.8 (24) | -0.05 (606) | 10 / -1.2 |
+| Accumulation calme (ACCUM., volat basse) || SL 2ATR · trailing 2ATR · 14J | 578 | -0.01 | -6.1 | 35% | 0.98 | -74.4 | 0.29 (126) | 1.7 (8) | -0.02 (652) | 39 / 3.2 |
+| Expansion rang<=10 || SL 1.5ATR · TP 2R · 3J | 375 | -0.04 | -14.2 | 37% | 0.94 | -38.1 | -0.11 (89) | -13.4 (21) | -0.10 (556) | 15 / -3.8 |
+| Expansion rang<=10 || SL 2ATR · TP 2R · 3J | 333 | -0.06 | -21.0 | 38% | 0.88 | -42.8 | -0.06 (76) | -4.9 (13) | -0.13 (508) | 25 / -8.9 |
+| Nouvel entrant Top 50 || SL 2ATR · trailing 2ATR · 14J | 1840 | -0.06 | -116.2 | 34% | 0.85 | -216.7 | 0.08 (481) | -7.7 (78) | -0.07 (2066) | 113 / 2.1 |
+| Tout le Top 50 (témoin) || SL 2ATR · trailing 2ATR · 14J | 2013 | -0.07 | -136.0 | 34% | 0.84 | -231.8 | 0.05 (530) | -10.5 (82) | -0.07 (2276) | 115 / 4.0 |
+| Retour sur EMA20 (|écart|<=1.5%, 7J>=10%) || SL 1ATR · TP 3R · 3J | 222 | -0.07 | -16.1 | 29% | 0.90 | -58.7 | 0.20 (66) | 0.3 (4) | -0.10 (308) | 6 / 1.7 |
+| Accumulation calme (ACCUM., volat basse) || SL 2ATR · trailing 3ATR · 30J | 455 | -0.08 | -34.1 | 26% | 0.87 | -129.8 | 0.52 (84) | 2.3 (7) | -0.09 (512) | 61 / 24.1 |
+| Retour sur EMA20 (|écart|<=1.5%, 7J>=10%) || SL 2ATR · TP 2R · 3J | 191 | -0.08 | -14.5 | 40% | 0.85 | -50.5 | 0.39 (59) | 1.7 (6) | -0.12 (268) | 6 / -0.2 |
+| Pullback en tendance (PULLBACK, pente EMA>0, rang<=25) || SL 2ATR · trailing 2ATR · 14J | 450 | -0.09 | -41.5 | 34% | 0.78 | -64.2 | 0.08 (142) | 0.2 (21) | -0.08 (485) | 32 / -1.8 |
+| Expansion rang<=10 || SL 1.5ATR · TP 3R · 7J | 319 | -0.09 | -29.8 | 27% | 0.87 | -37.6 | -0.20 (83) | -12.8 (18) | -0.16 (494) | 20 / 0.9 |
+| Retour sur EMA20 (|écart|<=1.5%, 7J>=10%) || SL 1.5ATR · TP 2R · 3J | 213 | -0.10 | -20.6 | 34% | 0.84 | -55.5 | 0.29 (62) | -0.1 (5) | -0.11 (293) | 5 / 0.8 |
+| Squeeze breakout (quiet<=10, close>plafond) || SL 1.5ATR · TP 2R · 3J | 37 | -0.10 | -3.7 | 30% | 0.85 | -10.5 | -0.16 (27) | -0.3 (6) | -0.09 (49) | 4 / -0.8 |
+| Retour sur EMA20 (|écart|<=1.5%, 7J>=10%) || SL 2ATR · trailing 2ATR · 14J | 201 | -0.10 | -20.7 | 35% | 0.75 | -37.6 | 0.11 (58) | 0.9 (4) | -0.10 (215) | 11 / 0.6 |
+| Nouvel entrant Top 50 || SL 2ATR · TP 2R · 3J | 1767 | -0.11 | -192.7 | 38% | 0.80 | -328.2 | 0.06 (415) | -1.6 (68) | -0.13 (2254) | 123 / -22.1 |
+| Tout le Top 50 (témoin) || SL 2ATR · TP 2R · 3J | 1966 | -0.11 | -224.4 | 37% | 0.79 | -351.4 | 0.01 (461) | -4.4 (71) | -0.13 (2481) | 129 / -23.4 |
+| Cassure plus haut 30J (prix>=haut 30J) || SL 1.5ATR · TP 2R · 3J | 19 | -0.12 | -2.3 | 32% | 0.83 | -8.4 | 0.55 (8) | 1.9 (1) | -0.02 (33) | 3 / 0.0 |
+| Accumulation calme (ACCUM., volat basse) || SL 2ATR · TP 2R · 3J | 575 | -0.12 | -70.5 | 38% | 0.77 | -142.5 | 0.28 (104) | 5.9 (16) | -0.22 (878) | 40 / -2.2 |
+| Accumulation calme (ACCUM., volat basse) || SL 1.5ATR · TP 2R · 3J | 620 | -0.12 | -76.8 | 35% | 0.81 | -169.6 | 0.33 (114) | 9.7 (19) | -0.19 (931) | 35 / -4.8 |
+| Pullback en tendance (PULLBACK, pente EMA>0, rang<=25) || SL 2ATR · TP 2R · 3J | 412 | -0.13 | -52.8 | 35% | 0.77 | -94.1 | 0.04 (115) | 6.3 (22) | -0.14 (573) | 30 / -3.0 |
+| Pullback en tendance (PULLBACK, pente EMA>0, rang<=25) || SL 1.5ATR · TP 2R · 3J | 451 | -0.14 | -62.4 | 33% | 0.78 | -104.7 | 0.10 (132) | 2.3 (27) | -0.15 (616) | 24 / -2.1 |
+| Tout le Top 50 (témoin) || SL 1.5ATR · TP 2R · 3J | 2296 | -0.14 | -323.3 | 34% | 0.78 | -466.7 | 0.00 (559) | -7.1 (88) | -0.15 (2858) | 110 / -16.1 |
+| Nouvel entrant Top 50 || SL 1.5ATR · TP 2R · 3J | 2019 | -0.14 | -289.3 | 34% | 0.77 | -415.4 | 0.02 (494) | -1.4 (83) | -0.15 (2547) | 103 / -20.3 |
+| Nouvel entrant Top 50 || SL 2ATR · trailing 3ATR · 30J | 1235 | -0.17 | -207.7 | 27% | 0.72 | -296.5 | 0.08 (270) | -1.7 (40) | -0.18 (1405) | 186 / 54.2 |
+| Accumulation calme (ACCUM., volat basse) || SL 1ATR · TP 3R · 3J | 686 | -0.17 | -116.6 | 27% | 0.78 | -221.6 | 0.22 (132) | -0.5 (27) | -0.22 (1002) | 28 / 0.5 |
+| Tout le Top 50 (témoin) || SL 1ATR · TP 3R · 3J | 2666 | -0.17 | -460.6 | 26% | 0.78 | -605.5 | -0.07 (662) | -13.9 (105) | -0.18 (3288) | 90 / 2.2 |
+| Tout le Top 50 (témoin) || SL 2ATR · trailing 3ATR · 30J | 1295 | -0.18 | -227.1 | 26% | 0.70 | -303.0 | 0.02 (280) | -4.5 (39) | -0.19 (1479) | 191 / 57.2 |
+| Squeeze breakout (quiet<=10, close>plafond) || SL 1ATR · TP 3R · 3J | 41 | -0.18 | -7.3 | 22% | 0.78 | -9.0 | -0.22 (28) | -4.6 (8) | -0.24 (53) | 1 / 1.0 |
+| Pullback en tendance (PULLBACK, pente EMA>0, rang<=25) || SL 1ATR · TP 3R · 3J | 506 | -0.18 | -91.7 | 25% | 0.76 | -137.4 | 0.12 (146) | -6.7 (36) | -0.22 (676) | 18 / 6.0 |
+| Nouvel entrant Top 50 || SL 1ATR · TP 3R · 3J | 2303 | -0.19 | -431.6 | 26% | 0.76 | -551.5 | -0.05 (572) | -10.6 (99) | -0.20 (2876) | 84 / -6.3 |
+| Tout le Top 50 (témoin) || SL 1.5ATR · TP 3R · 7J | 1697 | -0.19 | -329.6 | 25% | 0.74 | -449.4 | -0.05 (386) | 7.2 (40) | -0.24 (2195) | 157 / 17.7 |
+| Nouvel entrant Top 50 || SL 1.5ATR · TP 3R · 7J | 1540 | -0.21 | -320.4 | 25% | 0.72 | -432.5 | -0.03 (351) | 12.1 (42) | -0.26 (2019) | 155 / 15.9 |
+| Cassure plus haut 30J (prix>=haut 30J) || SL 2ATR · TP 2R · 3J | 16 | -0.22 | -3.5 | 31% | 0.70 | -8.1 | 0.06 (7) | — (0) | -0.18 (30) | 4 / 0.5 |
+| Pullback en tendance (PULLBACK, pente EMA>0, rang<=25) || SL 2ATR · trailing 3ATR · 30J | 327 | -0.22 | -72.7 | 26% | 0.63 | -95.0 | 0.07 (85) | -0.5 (10) | -0.21 (354) | 58 / 15.8 |
+| Accumulation calme (ACCUM., volat basse) || SL 1.5ATR · TP 3R · 7J | 522 | -0.23 | -118.2 | 25% | 0.71 | -179.1 | 0.22 (90) | -2.4 (6) | -0.36 (816) | 50 / 12.4 |
+| Retour sur EMA20 (|écart|<=1.5%, 7J>=10%) || SL 2ATR · trailing 3ATR · 30J | 159 | -0.23 | -36.4 | 26% | 0.61 | -52.0 | 0.23 (39) | 2.3 (3) | -0.23 (167) | 32 / 10.7 |
+| Cassure plus haut 30J (prix>=haut 30J) || SL 1ATR · TP 3R · 3J | 22 | -0.25 | -5.4 | 23% | 0.72 | -14.0 | 0.41 (8) | 1.8 (2) | -0.33 (37) | 1 / 0.9 |
+| Pullback en tendance (PULLBACK, pente EMA>0, rang<=25) || SL 1.5ATR · TP 3R · 7J | 365 | -0.26 | -95.7 | 22% | 0.67 | -136.3 | -0.21 (93) | 3.6 (9) | -0.29 (522) | 50 / 12.3 |
+| Retour sur EMA20 (|écart|<=1.5%, 7J>=10%) || SL 1.5ATR · TP 3R · 7J | 182 | -0.30 | -54.7 | 21% | 0.63 | -82.2 | 0.07 (41) | 2.1 (3) | -0.31 (257) | 23 / 10.7 |
+| Cassure plus haut 30J (prix>=haut 30J) || SL 1.5ATR · TP 3R · 7J | 20 | -0.31 | -6.2 | 20% | 0.65 | -12.3 | -0.06 (8) | -1.1 (1) | -0.12 (33) | 3 / 0.0 |
+| Squeeze breakout (quiet<=10, close>plafond) || SL 1.5ATR · TP 3R · 7J | 36 | -0.32 | -11.7 | 19% | 0.61 | -17.9 | -0.53 (27) | -3.3 (7) | -0.29 (48) | 5 / -0.9 |
+| Squeeze breakout (quiet<=10, close>plafond) || SL 2ATR · TP 2R · 3J | 29 | -0.32 | -9.4 | 24% | 0.53 | -13.1 | -0.42 (20) | -2.2 (5) | -0.20 (41) | 12 / -5.2 |
+| Accumulation calme (ACCUM., volat basse) || SL 2ATR · sans TP · 7J | 442 | -0.35 | -154.0 | 21% | 0.54 | -191.7 | 0.29 (70) | -0.6 (2) | -0.53 (717) | 74 / 46.3 |
+| Nouvel entrant Top 50 || SL 2ATR · sans TP · 7J | 1175 | -0.39 | -457.6 | 23% | 0.48 | -497.7 | -0.03 (234) | -14.9 (23) | -0.41 (1588) | 183 / 81.6 |
+| Tout le Top 50 (témoin) || SL 2ATR · sans TP · 7J | 1219 | -0.40 | -491.2 | 22% | 0.46 | -519.6 | -0.14 (246) | -13.7 (24) | -0.42 (1631) | 184 / 90.4 |
+| Pullback en tendance (PULLBACK, pente EMA>0, rang<=25) || SL 2ATR · sans TP · 7J | 300 | -0.47 | -140.9 | 18% | 0.41 | -159.0 | -0.17 (73) | -2.8 (6) | -0.51 (443) | 55 / 19.7 |
+| Retour sur EMA20 (|écart|<=1.5%, 7J>=10%) || SL 2ATR · sans TP · 7J | 144 | -0.52 | -74.7 | 18% | 0.36 | -82.3 | -0.26 (27) | 0.1 (1) | -0.54 (216) | 39 / 27.0 |
+| Squeeze breakout (quiet<=10, close>plafond) || SL 2ATR · sans TP · 7J | 27 | -0.74 | -19.9 | 7% | 0.23 | -19.9 | -0.93 (17) | -6.2 (6) | -0.36 (38) | 15 / 1.7 |
+| Cassure plus haut 30J (prix>=haut 30J) || SL 2ATR · sans TP · 7J | 14 | -1.03 | -14.5 | 0% | 0.00 | -14.5 | -1.04 (6) | -1.0 (1) | -0.60 (27) | 4 / 3.0 |
 
 ## Ce qui distingue ceux qui montent (+10 % en 24h)
 
-18745 observations · taux de base +4.7% montent ≥ +10 %, +6.8% baissent ≤ −10 %.
+18995 observations · taux de base +4.7% montent ≥ +10 %, +6.8% baissent ≤ −10 %.
 
 Groupe du bas (Q1) vs groupe du haut (Q5) de chaque variable. Une variable n'est utile que si "monte" grimpe **sans** que "baisse" grimpe autant.
 
 | Variable | Q1 monte | Q1 baisse | Q1 moy 24h | Q5 monte | Q5 baisse | Q5 moy 24h |
 |---|---|---|---|---|---|---|
-| Rang | +8.4% | +13.0% | -0.70% | +2.6% | +3.7% | -0.74% |
-| Score 30D | +3.5% | +5.3% | -0.80% | +8.2% | +12.2% | -0.67% |
-| Perf 24h | +4.8% | +6.1% | -0.63% | +9.2% | +15.4% | -0.84% |
-| Perf 7J | +4.8% | +4.6% | -0.32% | +10.2% | +15.8% | -0.91% |
-| Perf 30J | +3.3% | +5.4% | -0.87% | +10.1% | +13.7% | -0.77% |
-| Écart EMA20 4H | +5.0% | +5.6% | -0.43% | +9.9% | +16.9% | -1.19% |
-| Volume 24h / moy 7J | +3.6% | +3.8% | -0.58% | +7.2% | +15.4% | -1.59% |
-| Volatilité 3J | +0.7% | +1.1% | -0.65% | +11.0% | +17.7% | -0.91% |
-| Quiet % | +2.3% | +4.7% | -0.87% | +7.2% | +12.2% | -1.18% |
-| Écart plafond 14J | +7.3% | +9.1% | -0.57% | +4.4% | +7.0% | -0.73% |
-| Écart plus haut 30J | +6.7% | +8.8% | -0.82% | +5.2% | +5.9% | -0.33% |
+| Rang | +8.3% | +13.0% | -0.73% | +2.6% | +3.7% | -0.74% |
+| Score 30D | +3.5% | +5.3% | -0.77% | +8.1% | +12.3% | -0.72% |
+| Perf 24h | +4.7% | +6.1% | -0.63% | +9.1% | +15.4% | -0.88% |
+| Perf 7J | +4.8% | +4.6% | -0.34% | +10.1% | +15.8% | -0.96% |
+| Perf 30J | +3.3% | +5.4% | -0.86% | +9.8% | +13.6% | -0.87% |
+| Écart EMA20 4H | +4.9% | +5.6% | -0.44% | +9.9% | +16.8% | -1.24% |
+| Volume 24h / moy 7J | +3.6% | +3.8% | -0.59% | +7.1% | +15.4% | -1.60% |
+| Volatilité 3J | +0.7% | +1.1% | -0.65% | +10.8% | +17.8% | -0.96% |
+| Quiet % | +2.3% | +4.5% | -0.87% | +7.1% | +12.2% | -1.20% |
+| Écart plafond 14J | +7.2% | +9.0% | -0.56% | +4.3% | +7.0% | -0.79% |
+| Écart plus haut 30J | +6.7% | +8.7% | -0.82% | +5.1% | +5.9% | -0.41% |
 
-### Montées ≥ +10 % (photos du 2026-12-25)
+### Montées ≥ +10 % (photos du 2026-12-26)
 
 | Photo | Token | 24h | max 24h | rang | phase | 7J | vol 24h/7J | quiet | écart plafond |
 |---|---|---|---|---|---|---|---|---|---|
-| 12-24T20:00 | CATI | +54.7% | +57.9% | 5 | CORRECTION | 21.2% | 0.74× | 92 | -4.2% |
-| 12-24T16:00 | CATI | +40.3% | +45.4% | 4 | EXPANSION | 26.5% | 0.66× | 92 | +0.4% |
-| 12-24T08:00 | PYBOBO | +29.4% | +66.4% | 28 | PULLBACK | 13.0% | 0.71× | 5 | -4.7% |
 | 12-25T04:00 | CATI | +27.3% | +50.2% | 5 | EXPANSION | 24.9% | 0.78× | 92 | +0.6% |
-| 12-24T12:00 | CATI | +26.4% | +26.9% | 3 | EXPANSION | 20.7% | 0.60× | 70 | +2.9% |
-| 12-24T08:00 | CATI | +25.2% | +25.4% | 17 | PULLBACK | 12.0% | 0.52× | 70 | -4.6% |
-| 12-25T00:00 | CATI | +21.4% | +52.4% | 2 | EXPANSION | 25.6% | 0.76× | 92 | -0.9% |
-| 12-24T20:00 | CAP | +14.4% | +19.0% | 31 | ACCUMULATION | 1.8% | 2.52× | 73 | -36.5% |
-| 12-24T12:00 | HOME | +13.1% | +20.9% | 17 | EXPANSION | 147.8% | 1.43× | 100 | -13.8% |
-| 12-24T16:00 | HOME | +10.6% | +12.7% | 18 | CLIMAX | 166.4% | 1.16× | 100 | -7.3% |
+| 12-25T08:00 | RECALL | +13.8% | +16.2% | 44 | EXPANSION | 12.0% | 2.28× | 99 | -25.2% |
+| 12-25T08:00 | CORE | +12.0% | +40.7% | 48 | EXPANSION | 17.0% | 1.18× | 8 | -2.3% |
 | 12-25T04:00 | CAP | +10.6% | +14.9% | 9 | ACCUMULATION | 4.3% | 2.99× | 73 | -34.2% |
 
-_Médiane 24h de toutes les observations : -0.74%._
+_Médiane 24h de toutes les observations : -0.76%._
 
