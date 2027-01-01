@@ -1,0 +1,3 @@
+{"symbol":"BTCUSDT","t":1798762790592,"day":"2026-12-31","light":"🔴","prev":"🔴","changed":false,"action":"aucune","fillPx":null,"close":49372.9,"ema50":54344.264932802354,"top":66138.3,"reason":"clôture 49372.9 · EMA50 54344 ❌ · sommet 66138 ❌"}
+{"symbol":"ETHUSDT","t":1798762790592,"day":"2026-12-31","light":"🔴","prev":"🔴","changed":false,"action":"aucune","fillPx":null,"close":1599.76,"ema50":1662.4058278238695,"top":1866.8,"reason":"clôture 1599.76 · EMA50 1662 ❌ · sommet 1867 ❌"}
+{"symbol":"ROTATION","t":1798762790592,"day":"2026-12-31","light":"🔴","prev":"🔴","changed":false,"action":"aucune","fillPx":null,"hold":"cash","ethBtc":0.032401580624188575,"ethBtcEma50":0.030795937433706663,"reason":"feu BTC 🔴 · ETH/BTC 0.03240 > EMA50 0.03080 → cash"}
